@@ -11,6 +11,7 @@ import {
   Star
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import appScreensMockup from "@/assets/app-screens-mockup.jpg";
 
 const features = [
   {
@@ -188,6 +189,74 @@ export const Landing = () => {
                   </div>
                 </CardContent>
               </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Mobile App Section */}
+      <section className="px-6 py-20 bg-muted/20">
+        <div className="max-w-6xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="order-2 lg:order-1">
+              <h2 className="text-3xl md:text-4xl font-bold mb-6">
+                Take teejaro Everywhere
+              </h2>
+              <p className="text-lg text-muted-foreground mb-6">
+                Experience the full power of your crypto wallet on your mobile device. 
+                Manage your portfolio, make payments, and track investments on the go.
+              </p>
+              
+              <div className="space-y-4 mb-8">
+                <div className="flex items-center gap-3">
+                  <div className="w-6 h-6 rounded-full bg-gradient-primary flex items-center justify-center flex-shrink-0">
+                    <Check className="w-4 h-4 text-white" />
+                  </div>
+                  <span>Instant notifications for all transactions</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-6 h-6 rounded-full bg-gradient-primary flex items-center justify-center flex-shrink-0">
+                    <Check className="w-4 h-4 text-white" />
+                  </div>
+                  <span>Biometric authentication & security</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-6 h-6 rounded-full bg-gradient-primary flex items-center justify-center flex-shrink-0">
+                    <Check className="w-4 h-4 text-white" />
+                  </div>
+                  <span>Offline access to your wallet data</span>
+                </div>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button variant="outline" size="lg" className="flex items-center gap-2">
+                  <div className="w-6 h-6 bg-gradient-primary rounded"></div>
+                  <div className="text-left">
+                    <div className="text-xs text-muted-foreground">Download on the</div>
+                    <div className="font-semibold">App Store</div>
+                  </div>
+                </Button>
+                <Button variant="outline" size="lg" className="flex items-center gap-2">
+                  <div className="w-6 h-6 bg-gradient-accent rounded"></div>
+                  <div className="text-left">
+                    <div className="text-xs text-muted-foreground">Get it on</div>
+                    <div className="font-semibold">Google Play</div>
+                  </div>
+                </Button>
+              </div>
+            </div>
+
+            <div className="order-1 lg:order-2 relative">
+              <div className="relative z-10">
+                <img 
+                  src={appScreensMockup} 
+                  alt="teejaro mobile app screens showing crypto wallet interface"
+                  className="w-full h-auto rounded-2xl shadow-2xl"
+                />
+              </div>
+              {/* Background decoration */}
+              <div className="absolute -top-8 -right-8 w-72 h-72 bg-gradient-primary opacity-10 rounded-full blur-3xl"></div>
+              <div className="absolute -bottom-8 -left-8 w-56 h-56 bg-gradient-accent opacity-10 rounded-full blur-2xl"></div>
             </div>
           </div>
         </div>
