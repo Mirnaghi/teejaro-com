@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import appScreensMockup from "@/assets/app-screens-mockup.jpg";
+import { useEffect } from "react";
 
 const features = [
   {
@@ -47,6 +48,10 @@ const benefits = [
 ];
 
 export const Landing = () => {
+  useEffect(() => {
+    console.log("Landing component mounted successfully");
+  }, []);
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* Navigation */}
