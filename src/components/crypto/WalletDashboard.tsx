@@ -12,7 +12,7 @@ export const WalletDashboard = () => {
       <header className="flex items-center justify-between p-4 border-b border-border/50">
         <div>
           <h1 className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
-            CryptoWallet
+            teejaro
           </h1>
           <p className="text-sm text-muted-foreground">Good morning, Alex</p>
         </div>

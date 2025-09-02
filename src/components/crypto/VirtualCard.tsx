@@ -19,7 +19,7 @@ export const VirtualCard = () => {
         <div className="flex justify-between items-start mb-8">
           <div>
             <p className="text-sm opacity-80 mb-1">Virtual Card</p>
-            <p className="text-2xl font-bold">CryptoWallet</p>
+            <p className="text-2xl font-bold">teejaro</p>
           </div>
           <div className="flex items-center gap-2">
             <CreditCard className="w-8 h-8 opacity-80" />
