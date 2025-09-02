@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { Logo } from "@/components/ui/logo";
 import { 
   CreditCard, 
   Globe, 
@@ -49,12 +50,12 @@ export const Landing = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* Navigation */}
-      <nav className="flex items-center justify-between p-6 border-b border-border/50">
+      <nav className="flex items-center justify-between p-6 py-0 border-b border-border/50">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-lg bg-gradient-primary"></div>
-          <h1 className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
-            teejaro
-          </h1>
+          <Logo width={88} height={88} />
+          {/* <h1 className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+            TJR
+          </h1> */}
         </div>
         <div className="flex items-center gap-4">
           <Link to="/app">
@@ -141,7 +142,7 @@ export const Landing = () => {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                Why Choose teejaro?
+                Why Choose TJR?
               </h2>
               <p className="text-lg text-muted-foreground mb-8">
                 Built for the modern financial landscape with features that traditional banks can't match.
@@ -200,7 +201,7 @@ export const Landing = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                Take teejaro Everywhere
+                Take TJR Everywhere
               </h2>
               <p className="text-lg text-muted-foreground mb-6">
                 Experience the full power of your crypto wallet on your mobile device. 
@@ -230,14 +231,14 @@ export const Landing = () => {
 
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button variant="outline" size="lg" className="flex items-center gap-2">
-                  <div className="w-6 h-6 bg-gradient-primary rounded"></div>
+                  <Logo width={32} height={32} />
                   <div className="text-left">
                     <div className="text-xs text-muted-foreground">Download on the</div>
                     <div className="font-semibold">App Store</div>
                   </div>
                 </Button>
                 <Button variant="outline" size="lg" className="flex items-center gap-2">
-                  <div className="w-6 h-6 bg-gradient-accent rounded"></div>
+                  <Logo width={32} height={32} />
                   <div className="text-left">
                     <div className="text-xs text-muted-foreground">Get it on</div>
                     <div className="font-semibold">Google Play</div>
@@ -250,7 +251,7 @@ export const Landing = () => {
               <div className="relative z-10">
                 <img 
                   src={appScreensMockup} 
-                  alt="teejaro mobile app screens showing crypto wallet interface"
+                  alt="TJR mobile app screens showing crypto wallet interface"
                   className="w-full h-auto rounded-2xl shadow-2xl"
                 />
               </div>
@@ -286,13 +287,13 @@ export const Landing = () => {
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-gradient-primary"></div>
-              <span className="text-xl font-bold bg-gradient-primary bg-clip-text text-transparent">
-                teejaro
-              </span>
+              <Logo width={88} height={88} />
+              {/* <span className="text-xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+                TJR
+              </span> */}
             </div>
             <div className="flex items-center gap-6 text-sm text-muted-foreground">
-              <span>© 2024 teejaro. All rights reserved.</span>
+              <span>© 2024 TJR. All rights reserved.</span>
               <a href="#" className="hover:text-foreground">Privacy</a>
               <a href="#" className="hover:text-foreground">Terms</a>
               <a href="#" className="hover:text-foreground">Support</a>

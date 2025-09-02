@@ -2,6 +2,7 @@ import { VirtualCard } from "./VirtualCard";
 import { PortfolioOverview } from "./PortfolioOverview";
 import { QuickActions } from "./QuickActions";
 import { RecentTransactions } from "./RecentTransactions";
+import { Logo } from "@/components/ui/logo";
 import { Bell, User, Settings } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -10,11 +11,14 @@ export const WalletDashboard = () => {
     <div className="min-h-screen bg-background text-foreground">
       {/* Header */}
       <header className="flex items-center justify-between p-4 border-b border-border/50">
-        <div>
-          <h1 className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
-            teejaro
-          </h1>
-          <p className="text-sm text-muted-foreground">Good morning, Alex</p>
+        <div className="flex items-center gap-2">
+          <Logo width={36} height={36} />
+          <div>
+            <h1 className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+              TJR
+            </h1>
+            <p className="text-sm text-muted-foreground">Good morning, Alex</p>
+          </div>
         </div>
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="icon">
@@ -48,7 +52,7 @@ export const WalletDashboard = () => {
       <nav className="fixed bottom-0 left-0 right-0 bg-card border-t border-border/50 p-4">
         <div className="flex items-center justify-around max-w-md mx-auto">
           <Button variant="ghost" className="flex flex-col items-center gap-1 h-auto py-2">
-            <div className="w-6 h-6 rounded-full bg-gradient-primary"></div>
+            <Logo width={32} height={32} />
             <span className="text-xs">Wallet</span>
           </Button>
           <Button variant="ghost" className="flex flex-col items-center gap-1 h-auto py-2">
